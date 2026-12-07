@@ -10,47 +10,47 @@ git:
     flex-objects:
         url: 'https://github.com/trilbymedia/grav-plugin-flex-objects'
         path: user/plugins/flex-objects
-        branch: master
+        branch: main
     form:
         url: 'https://github.com/getgrav/grav-plugin-form'
         path: user/plugins/form
-        branch: master
+        branch: main
     login:
         url: 'https://github.com/getgrav/grav-plugin-login'
         path: user/plugins/login
-        branch: master
+        branch: main
     email:
         url: 'https://github.com/getgrav/grav-plugin-email'
         path: user/plugins/email
-        branch: master
+        branch: main
     problems:
         url: 'https://github.com/getgrav/grav-plugin-problems'
         path: user/plugins/problems
-        branch: master
+        branch: main
     error:
         url: 'https://github.com/getgrav/grav-plugin-error'
         path: user/plugins/error
-        branch: master
+        branch: main
     breadcrumbs:
         url: 'https://github.com/getgrav/grav-plugin-breadcrumbs'
         path: user/plugins/breadcrumbs
-        branch: master
+        branch: main
     anchors:
         url: 'https://github.com/getgrav/grav-plugin-anchors'
         path: user/plugins/anchors
-        branch: master
+        branch: main
     highlight:
         url: 'https://github.com/getgrav/grav-plugin-highlight'
         path: user/plugins/highlight
-        branch: master
+        branch: main
     simplesearch:
         url: 'https://github.com/getgrav/grav-plugin-simplesearch'
         path: user/plugins/simplesearch
-        branch: master
+        branch: main
     learn2:
         url: 'https://github.com/getgrav/grav-theme-learn2'
         path: user/themes/learn2
-        branch: master
+        branch: main
 links:
     admin2:
         src: grav-plugin-admin2
